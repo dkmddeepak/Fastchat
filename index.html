@@ -1,104 +1,188 @@
 <!DOCTYPE html>
-<html>
+<html lang="hi">
 <head>
-    <title>FastChat AI - तेज़ AI चैटबॉट</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FastChat AI - तेज़ और स्मार्ट चैटबॉट। ChatGPT जैसा अनुभव। हिंदी में AI चैट।">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
-        body { background: #1a1a2e; color: white; min-height: 100vh; padding: 15px; }
-        
-        .header { background: rgba(255,255,255,0.05); padding: 20px; border-radius: 15px; margin-bottom: 20px; }
-        .logo { display: flex; align-items: center; gap: 15px; }
-        .logo-icon { background: linear-gradient(135deg, #FF6B6B, #FF8E53); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; }
-        
-        /* गुलाबी इनपुट बॉक्स */
-        #user-input {
-            background: rgba(255, 182, 193, 0.2);
-            border: 2px solid rgba(255, 105, 180, 0.6);
-            border-radius: 25px;
-            padding: 15px 20px;
-            color: white;
-            width: 100%;
-            font-size: 16px;
-            margin: 15px 0;
-        }
-        
-        /* हरा सेंड बटन */
-        .send-btn {
-            background: linear-gradient(135deg, #4CAF50, #2E7D32);
-            color: white;
-            border: none;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            font-size: 24px;
-            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
-        }
-        
-        .message { padding: 12px 15px; margin: 10px 0; border-radius: 15px; max-width: 85%; }
-        .user-message { background: rgba(76, 175, 80, 0.15); margin-left: auto; border: 1px solid rgba(76, 175, 80, 0.3); }
-        .bot-message { background: rgba(255, 107, 107, 0.1); border: 1px solid rgba(255, 107, 107, 0.3); }
-        
-        .footer { background: rgba(0,0,0,0.2); padding: 20px; border-radius: 15px; margin-top: 20px; text-align: center; }
-        .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin: 15px 0; }
-        .footer-links a { color: #4CAF50; text-decoration: none; }
-        
-        .ad-box { background: rgba(255,255,255,0.05); padding: 15px; border-radius: 10px; margin: 15px 0; text-align: center; }
-        
-        @media (min-width: 768px) {
-            body { max-width: 800px; margin: 0 auto; }
-            .input-group { display: flex; }
-            #user-input { margin: 0; }
-            .send-btn { margin-left: 10px; }
-        }
-    </style>
+    <title>FastChat AI - ChatGPT जैसा AI टूल</title>
+    <meta name="description" content="FastChat AI - तेज़ और स्मार्ट AI चैटबॉट। ChatGPT की तरह काम करता है।">
+    <meta name="keywords" content="FastChat AI, ChatGPT Alternative, AI Chatbot, Hindi AI">
+    
+    <!-- CSS लिंक -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AdSense कोड यहाँ डालें -->
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
 </head>
 <body>
-    <div class="header">
-        <div class="logo">
-            <div class="logo-icon">⚡</div>
-            <div>
-                <h1>FastChat AI</h1>
-                <p style="color:#aaa; font-size:14px;">तेज़ AI चैटबॉट - ChatGPT जैसा अनुभव</p>
+    <div class="container">
+        <!-- हेडर -->
+        <header>
+            <div class="logo-container">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>FastChat AI</h1>
+                    <p class="tagline">तेज़ AI चैटबॉट - ChatGPT जैसा अनुभव</p>
+                </div>
             </div>
-        </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link">होम</a></li>
+                    <li><a href="#features" class="nav-link">विशेषताएं</a></li>
+                    <li><a href="#about" class="nav-link">हमारे बारे में</a></li>
+                    <li><a href="#privacy" class="nav-link">गोपनीयता</a></li>
+                    <li><a href="#contact" class="nav-link">संपर्क</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- मुख्य कंटेंट -->
+        <main>
+            <div class="chat-container" id="home">
+                <!-- साइडबार -->
+                <aside class="sidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-history"></i> चैट इतिहास</h3>
+                        <button class="clear-btn" id="clear-history">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                    <div class="chat-history" id="chat-history">
+                        <div class="history-item active">
+                            <i class="fas fa-comment"></i>
+                            <span>नया चैट प्रारंभ करें</span>
+                        </div>
+                    </div>
+                    
+                    <!-- AdSense Area -->
+                    <div class="ad-container">
+                        <div class="ad-label">विज्ञापन</div>
+                        <div class="ad-content">
+                            <!-- अपना AdSense कोड यहाँ डालें -->
+                            <p>AdSense विज्ञापन यहाँ दिखेगा</p>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- मुख्य चैट एरिया -->
+                <div class="main-chat">
+                    <div class="chat-header">
+                        <h2><i class="fas fa-robot"></i> FastChat AI</h2>
+                        <div class="model-selector">
+                            <select id="model-select">
+                                <option value="fastchat">FastChat AI</option>
+                                <option value="gpt-3.5">GPT-3.5</option>
+                                <option value="gpt-4">GPT-4</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- मैसेजेस कंटेनर -->
+                    <div class="messages-container" id="messages-container">
+                        <div class="welcome-message">
+                            <div class="welcome-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>FastChat AI में आपका स्वागत है!</h3>
+                            <p>तेज़ और स्मार्ट AI चैटबॉट। कोई भी प्रश्न पूछें - हिंदी या अंग्रेजी में।</p>
+                            
+                            <div class="quick-questions">
+                                <button class="quick-btn" data-question="FastChat क्या है?">
+                                    <i class="fas fa-question-circle"></i> FastChat क्या है?
+                                </button>
+                                <button class="quick-btn" data-question="तुम कितने तेज़ हो?">
+                                    <i class="fas fa-bolt"></i> तुम कितने तेज़ हो?
+                                </button>
+                                <button class="quick-btn" data-question="AdSense कैसे लगाएं?">
+                                    <i class="fas fa-ad"></i> AdSense कैसे लगाएं?
+                                </button>
+                                <button class="quick-btn" data-question="मुफ्त कैसे है?">
+                                    <i class="fas fa-free-code-camp"></i> मुफ्त कैसे है?
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- इनपुट एरिया -->
+                    <div class="input-area">
+                        <div class="input-wrapper">
+                            <!-- गुलाबी इनपुट बॉक्स -->
+                            <input type="text" 
+                                   id="user-input" 
+                                   class="message-input"
+                                   placeholder="गुलाबी बॉक्स में अपना प्रश्न टाइप करें..."
+                                   autocomplete="off">
+                            
+                            <!-- हरा सेंड बटन -->
+                            <button class="send-button" id="send-button">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="input-info">
+                            <p>
+                                <i class="fas fa-info-circle"></i>
+                                FastChat AI तेज़ प्रतिक्रिया देता है। उत्तरों की सटीकता की पुष्टि करें।
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- फुटर -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section" id="about">
+                    <h3><i class="fas fa-info-circle"></i> FastChat AI के बारे में</h3>
+                    <p>FastChat AI एक उन्नत AI चैटबॉट है जो ChatGPT की तरह काम करता है। यह तेज़, स्मार्ट और हिंदी-अंग्रेजी दोनों में उत्तर देता है।</p>
+                </div>
+                
+                <div class="footer-section" id="features">
+                    <h3><i class="fas fa-star"></i> विशेषताएं</h3>
+                    <ul>
+                        <li><i class="fas fa-bolt"></i> सुपर फास्ट रिस्पॉन्स</li>
+                        <li><i class="fas fa-language"></i> हिंदी + अंग्रेजी समर्थन</li>
+                        <li><i class="fas fa-shield-alt"></i> सुरक्षित और निजी</li>
+                        <li><i class="fas fa-mobile-alt"></i> मोबाइल फ्रेंडली</li>
+                        <li><i class="fas fa-ad"></i> AdSense ऑप्टिमाइज़्ड</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section" id="privacy">
+                    <h3><i class="fas fa-shield-alt"></i> गोपनीयता नीति</h3>
+                    <p>हम आपकी निजता का सम्मान करते हैं। आपकी चैट डेटा सुरक्षित रखी जाती है और तीसरे पक्ष के साथ साझा नहीं की जाती।</p>
+                </div>
+                
+                <div class="footer-section" id="contact">
+                    <h3><i class="fas fa-envelope"></i> संपर्क जानकारी</h3>
+                    <p><i class="fas fa-globe"></i> वेबसाइट: FastChat AI</p>
+                    <p><i class="fab fa-github"></i> GitHub: dkmddeej</p>
+                    <p><i class="fas fa-envelope"></i> ईमेल: contact@fastchatai.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#" class="footer-link" onclick="showModal('terms')">सेवा की शर्तें</a>
+                <a href="#" class="footer-link" onclick="showModal('privacy-policy')">गोपनीयता नीति</a>
+                <a href="#" class="footer-link" onclick="showModal('cookies')">कुकी नीति</a>
+                <a href="#" class="footer-link" onclick="showModal('disclaimer')">डिस्क्लेमर</a>
+                <a href="#" class="footer-link" onclick="showModal('contact')">संपर्क करें</a>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2023 FastChat AI. सर्वाधिकार सुरक्षित।</p>
+                <p class="disclaimer-note">यह एक डेमो वेबसाइट है। ChatGPT OpenAI का ट्रेडमार्क है।</p>
+            </div>
+        </footer>
     </div>
-    
-    <div class="ad-box">
-        <p style="color:#aaa; font-size:12px; margin-bottom:5px;">ADVERTISEMENT</p>
-        <p style="color:#888;">AdSense कोड यहाँ लगेगा</p>
-    </div>
-    
-    <div id="chat-container" style="min-height: 400px; padding: 10px;">
-        <div class="message bot-message">
-            <strong>FastChat AI:</strong> नमस्ते! 👋 मैं FastChat AI हूँ। आपकी कैसे सहायता कर सकता हूँ? ⚡
-        </div>
-    </div>
-    
-    <div class="input-group">
-        <input type="text" id="user-input" placeholder="गुलाबी बॉक्स में अपना प्रश्न टाइप करें..." autocomplete="off">
-        <button onclick="sendMessage()" class="send-btn">➤</button>
-    </div>
-    
-    <div style="margin: 15px 0; text-align: center;">
-        <p style="color:#aaa; margin-bottom: 10px; font-size:14px;">त्वरित प्रश्न:</p>
-        <button onclick="askQuestion('FastChat क्या है?')" style="background:rgba(255,107,107,0.1); border:1px solid rgba(255,107,107,0.3); color:#FF6B6B; padding:10px 15px; border-radius:20px; margin:5px; font-size:14px;">FastChat क्या है?</button>
-        <button onclick="askQuestion('मैं कैसे काम करता हूँ?')" style="background:rgba(255,107,107,0.1); border:1px solid rgba(255,107,107,0.3); color:#FF6B6B; padding:10px 15px; border-radius:20px; margin:5px; font-size:14px;">मैं कैसे काम करता हूँ?</button>
-        <button onclick="askQuestion('AdSense कैसे लगाएं?')" style="background:rgba(255,107,107,0.1); border:1px solid rgba(255,107,107,0.3); color:#FF6B6B; padding:10px 15px; border-radius:20px; margin:5px; font-size:14px;">AdSense कैसे लगाएं?</button>
-    </div>
-    
-    <div class="footer">
-        <h3>FastChat AI</h3>
-        <p>तेज़, स्मार्ट और मुफ्त AI चैटबॉट</p>
-        
-        <div class="footer-links">
-            <a href="#" onclick="showTerms()">सेवा की शर्तें</a>
-            <a href="#" onclick="showPrivacy()">गोपनीयता</a>
-            <a href="#" onclick="showContact()">संपर्क</a>
-        </div>
-        
-        <p style="margin-top: 15px; font-size: 12px; color: #666;">
-            © 2023 FastChat AI | GitHub: dkmddeej
-        </p>
-    </div>
+
+    <!-- JavaScript फ़ाइल लिंक -->
+    <script src="script.js"></script>
+</body>
+</html>
